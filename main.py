@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 from pydantic import BaseModel
 
-app = FastAPI(title="Medicine Schedule Management API")
+app = FastAPI(title="Medicine Schedule Management API ")
 
 
 # ==========================================
